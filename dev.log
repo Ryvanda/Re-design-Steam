@@ -1,0 +1,146 @@
+
+> steam-clone@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 532ms
+
+○ Compiling / ...
+ GET / 200 in 4.9s (next.js: 4.1s, application-code: 754ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+      <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+        <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+          <LoadingBoundary name="/" loading={null}>
+            <HTTPAccessFallbackBoundary notFound={{...}} forbidden={undefined} unauthorized={undefined}>
+              <HTTPAccessFallbackErrorBoundary pathname="/" notFound={{...}} forbidden={undefined} ...>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+                      <SegmentViewNode type="page" pagePath="src/page.tsx">
+                        <SegmentTrieNode>
+                        <Home>
+                          <div className="max-w-[120...">
+                            <div className="flex items...">
+                              <div className="relative">
+                                <input
+                                  type="text"
+                                  placeholder="Search Store"
+                                  className="bg-[#316282]/30 text-white pl-10 pr-4 py-1.5 rounded-sm border border-tra..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                                ...
+                              ...
+                            ...
+                      ...
+                    ...
+        ...
+ 
+ GET /login 200 in 686ms (next.js: 558ms, application-code: 129ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="login/" loading={null}>
+        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/login" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="src/login/...">
+                  <SegmentTrieNode>
+                  <ClientPageRoot Component={function LoginPage} serverProvidedParams={{...}}>
+                    <LoginPage params={Promise} searchParams={Promise}>
+                      <div className="min-h-[70v...">
+                        <div className="bg-[#181a2...">
+                          <h1>
+                          <form onSubmit={function handleLogin} className="space-y-6">
+                            <div>
+                              <label>
+                              <input
+                                type="text"
+                                value="user@test.com"
+                                onChange={function onChange}
+                                className="w-full bg-[#32353c] text-white p-3 rounded border-none focus:ring-2 focus:r..."
+                                required={true}
+-                               style={{caret-color:"transparent"}}
+                              >
+                            <div>
+                              <label>
+                              <input
+                                type="password"
+                                value="password123"
+                                onChange={function onChange}
+                                className="w-full bg-[#32353c] text-white p-3 rounded border-none focus:ring-2 focus:r..."
+                                required={true}
+-                               style={{caret-color:"transparent"}}
+                              >
+                            ...
+                ...
+              ...
+ 
+ GET /cart 200 in 633ms (next.js: 485ms, application-code: 148ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RenderFromTemplateContext>
+      <ScrollAndMaybeFocusHandler cacheNode={{rsc:{...}, ...}}>
+        <InnerScrollAndFocusHandlerOld focusAndScrollRef={{scrollRef:null, ...}} cacheNode={{rsc:{...}, ...}}>
+          <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+            <LoadingBoundary name="cart/" loading={null}>
+              <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+                <RedirectBoundary>
+                  <RedirectErrorBoundary router={{...}}>
+                    <InnerLayoutRouter url="/cart" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} ...>
+                      <SegmentViewNode type="page" pagePath="src/cart/p...">
+                        <SegmentTrieNode>
+                        <CartPage>
+                          <div className="max-w-[940...">
+                            <div className="flex items...">
+                              <div className="relative">
+                                <input
+                                  type="text"
+                                  placeholder="Search Store"
+                                  className="bg-[#316282]/30 text-white pl-10 pr-4 py-1.5 rounded-full border border-t..."
+-                                 style={{caret-color:"transparent"}}
+                                >
+                              ...
+                            ...
+                      ...
+                    ...
+          ...
+ 
+ GET /detail/1 200 in 1718ms (next.js: 1581ms, application-code: 138ms)
