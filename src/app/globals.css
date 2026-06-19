@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #171a21; /* Steam dark theme background */
+  --foreground: #c6d4df; /* Steam text color */
+  --header-bg: #171d25;
+  --footer-bg: #171a21;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Motiva Sans', Arial, Helvetica, sans-serif;
+}
+
+/* Custom Steam-like scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #1e2833;
+}
+::-webkit-scrollbar-thumb {
+  background: #4b6175;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #66c0f4;
+}
